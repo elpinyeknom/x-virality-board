@@ -26,7 +26,7 @@
   "title": "Daily X narrative digest — 2026-12-16",
   "date": "2026-12-16",
   "timezone": "America/Chicago",
-  "updated": "2026-12-16T11:18:50-06:00",
+  "updated": "2026-12-16T11:19:07-06:00",
   "brand_title": "Your X Virality Score",
   "brand_handle": "@mfDUDErino",
   "hits": [
@@ -1075,8 +1075,8 @@
   ],
   "virals_target": 5,
   "virals_window": "2026-12-15 ~11:15 CT through 2026-12-16 ~11:15 CT",
-  "virals_narrative": "Google had the day. 17 watchlist originals cleared 5,000 views from 8 accounts (15★, 2 off-lane). Rowan Cheung's 48-hour roundup led (1.22M) on Anthropic's agent numbers, OpenAI's Beal's conjecture claim and Skydive, then Logan Kilpatrick's Gemini Decision 2 launch ($0.10 per 1M input, $0 output, 1.16M), paid Neon plans through Workspace (327k) and Lyria 4 (182k). Pieter Levels shared ChartMogul data showing growth for SaaS under $300k ARR fell from 21.6% to 2.0% (97k). Skydive talk continued, with Tony Dinh noting slow clicking even on the $200 plan. Outside the list, Anthropic's agent-teams research (1.66M) and Claude Code voice mode (1.25M) were the builder-relevant posts.",
-  "narrative_synthesis": "Google had the day. 17 watchlist originals cleared 5,000 views from 8 accounts (15★, 2 off-lane). Rowan Cheung's 48-hour roundup led (1.22M) on Anthropic's agent numbers, OpenAI's Beal's conjecture claim and Skydive, then Logan Kilpatrick's Gemini Decision 2 launch ($0.10 per 1M input, $0 output, 1.16M), paid Neon plans through Workspace (327k) and Lyria 4 (182k). Pieter Levels shared ChartMogul data showing growth for SaaS under $300k ARR fell from 21.6% to 2.0% (97k). Skydive talk continued, with Tony Dinh noting slow clicking even on the $200 plan. Outside the list, Anthropic's agent-teams research (1.66M) and Claude Code voice mode (1.25M) were the builder-relevant posts.",
+  "virals_narrative": "Google had the day. 17 watchlist originals cleared 5,000 views from 8 accounts (14★, 2 off-lane). Rowan Cheung's 48-hour roundup led (1.22M) on Anthropic's agent numbers, OpenAI's Beal's conjecture claim and Skydive, then Logan Kilpatrick's Gemini Decision 2 launch ($0.10 per 1M input, $0 output, 1.16M), paid Neon plans through Workspace (327k) and Lyria 4 (182k). Pieter Levels shared ChartMogul data showing growth for SaaS under $300k ARR fell from 21.6% to 2.0% (97k). Skydive talk continued, with Tony Dinh noting slow clicking even on the $200 plan. Outside the list, Anthropic's agent-teams research (1.66M) and Claude Code voice mode (1.25M) were the builder-relevant posts.",
+  "narrative_synthesis": "Google had the day. 17 watchlist originals cleared 5,000 views from 8 accounts (14★, 2 off-lane). Rowan Cheung's 48-hour roundup led (1.22M) on Anthropic's agent numbers, OpenAI's Beal's conjecture claim and Skydive, then Logan Kilpatrick's Gemini Decision 2 launch ($0.10 per 1M input, $0 output, 1.16M), paid Neon plans through Workspace (327k) and Lyria 4 (182k). Pieter Levels shared ChartMogul data showing growth for SaaS under $300k ARR fell from 21.6% to 2.0% (97k). Skydive talk continued, with Tony Dinh noting slow clicking even on the $200 plan. Outside the list, Anthropic's agent-teams research (1.66M) and Claude Code voice mode (1.25M) were the builder-relevant posts.",
   "patterns": [
     "Google launch day: @OfficialLoganK Gemini Decision 2 (1.16M), Lyria 4 (182k), Gemini Titanium (91k), Neon plans via Workspace (327k); @Google (893k, 886k), @sundarpichai (330k), @GoogleAIStudio (357k, 159k, 154k)",
     "Skydive reactions, day two: @AlexFinn video (48k), @gregisenberg x @danshipper episode (28k, 9k), @theo (76k), @tdinh_me slow clicks on $200 plan (8.9k), @thsottiaux Skydive + Astra (1.03M)",
